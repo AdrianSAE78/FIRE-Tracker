@@ -21,7 +21,9 @@ df_equity = get_data("SELECT * FROM equity")
 fire_goal = df_parameters['fire_number_goal'][0]
 contribution = df_parameters['monthly_contribution'][0]
 df_voo = df_equity[df_equity['asset'] == 'ETF VOO']
-voo_market_price = 603.82 
+
+voo_market_price = 603.82
+
 current_fire_balance = df_voo['shares_quantity'].sum() * voo_market_price
 progress_percentage = (current_fire_balance / fire_goal) * 100
 df_flow = get_data("SELECT * FROM flow_friction")

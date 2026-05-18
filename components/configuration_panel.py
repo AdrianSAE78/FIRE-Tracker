@@ -37,7 +37,6 @@ def Configuration():
         st.text_input("Aporte Mensual ($)", value="200", help="¿Cuál es tu aporte mensual a tu inversión?")
         st.button("Guardar Parámetros", help="Haz clic para guardar tus parámetros de independencia financiera. Esto te ayudará a personalizar tu camino hacia la independencia financiera y a realizar un seguimiento de tu progreso.")
 
-
     elif selected == "Patrimonio y Asignación de Activos":
         st.text_input("Categoría de Inversión", value="Largo Plazo (FIRE)", help="¿En qué categoría de inversión estás aportando? Esto puede ser importante para calcular tu progreso hacia la independencia financiera, ya que diferentes categorías de inversión pueden tener diferentes tasas de retorno y riesgos asociados.")
         st.text_input("Activo", value="VOO", help="¿En qué activo estás invirtiendo para alcanzar tu meta de independencia financiera? Esto puede ser importante para calcular tu progreso, ya que diferentes activos pueden tener diferentes tasas de retorno y riesgos asociados.")
