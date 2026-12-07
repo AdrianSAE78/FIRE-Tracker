@@ -33,6 +33,7 @@ pip-delete-this-directory.txt
 # Environments
 .env
 .envrc
+.env*.local
 .venv
 env/
 venv/
@@ -40,6 +41,16 @@ ENV/
 env.bak/
 venv.bak/
 
-
 # Streamlit
 .streamlit/secrets.toml
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+next-env.d.ts
+
+# Local databases & personal data seeds
+*.db
+*.sqlite*
+supabase/seed_personal.sql
